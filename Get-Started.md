@@ -65,7 +65,7 @@ To run multiple commands, separate them with a comma:
 }]
 ```
 
-### Renaming Files Automatically
+###### Renaming ######
 
 You can rename files using predefined rules for consistency. Use either a constant name or variables for dynamic naming:
 
@@ -104,16 +104,14 @@ List of available variables:
 - **Active**: Check to activate the workflow.
 - **Preview**: If set to 1, a window will open for user interaction; otherwise, the task will run silently in the background.
 
-## PDF Editing and Additional Features
+ 
 
-AzMailer also provides the following functionalities:
-
-- **PDF Editing**: Merge multiple PDFs, insert images, and add text.
-- **XRechnung**: Create and validate XRechnungen following current standards.
-- **File Copying**: Automate file copying to local directories or network locations.
-- **Email Sending**: Send files via SMTP with HTML formatting and customizable sending limits (e.g., emails per minute/hour/day).
-- **Printing**: Send files to physical or virtual printers with personalized settings (color, paper tray, number of copies, etc.).
-- **FTP Upload**: Upload files to FTP servers automatically.
-- **Trigger Functions**: Execute workflows based on time schedules or custom-defined events.
+- ######PDF Editing###### Merge multiple PDFs, insert images, and add text.
+- ######XRechnung###### Create and validate XRechnungen following current standards.
+- ######File Copying###### Automate file copying to local directories or network locations.
+- ######Email Sending###### Send files via SMTP with HTML formatting and customizable sending limits (e.g., emails per minute/hour/day).
+- ######Printing###### Send files to physical or virtual printers with personalized settings (color, paper tray, number of copies, etc.).
+- ######FTP Upload###### Upload files to FTP servers automatically.
+- ######Trigger Functions###### Execute workflows based on time schedules or custom-defined events.
 
 This provides a modern, streamlined approach to configuring and automating your workflows with AzMailer.
