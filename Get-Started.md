@@ -1,7 +1,7 @@
 
 
 
-# Get Started Wiki
+# Get Started 
 
 ## Requirements
 
