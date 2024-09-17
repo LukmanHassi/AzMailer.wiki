@@ -58,7 +58,7 @@ To perform multiple actions, separate commands with a comma:
   "Print": {}
 }]
 ```
-
+## Actions
 ### Renaming Files
 
 You can rename files based on predefined rules using either fixed names or variables.
