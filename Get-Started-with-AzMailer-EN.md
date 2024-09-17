@@ -59,7 +59,10 @@ To perform multiple actions, separate commands with a comma:
 }]
 ```
 ## Actions
-> ### Renaming Files
+
+***
+
+### Renaming Files
 
 You can rename files based on predefined rules using either fixed names or variables.
 
