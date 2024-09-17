@@ -59,7 +59,7 @@ To perform multiple actions, separate commands with a comma:
 }]
 ```
 
-#### Renaming Files
+### Renaming Files
 
 You can rename files based on predefined rules using either fixed names or variables.
 
@@ -91,7 +91,7 @@ Available variables:
 - `%extension%`: File extension
 - `%filenamewithoutextension%`: Filename without extension
 
-#### PDF Editing
+### PDF Editing
 
 Merge PDFs, insert images, and add text.
 
@@ -103,37 +103,37 @@ Merge PDFs, insert images, and add text.
 - **Font**: Set the font color and size. For example, `252, 0, 0, 12` (RGB and size).
 - **Stamp**: Apply a PDF, image, or text as a stamp.
 
-#### XRechnung
+### XRechnung
 
 Create and validate XRechnungen according to current standards.
 
 - **Valid Parameters**: `Active`, `Profile`, `Target`, `Preview`, `Source`, `XRechnung`, `Note`
 
-#### File Copying
+### File Copying
 
 Automate file copying to local directories or network locations.
 
 - **Valid Parameters**: `Active`, `Profile`, `Target`, `Preview`, `Source`, `Copying`, `Note`
 
-#### Email Sending
+### Email Sending
 
 Send files via SMTP with customizable email limits (e.g., emails per minute/hour/day) and HTML formatting.
 
 - **Valid Parameters**: `Active`, `Profile`, `Target`, `Preview`, `Source`, `Email`, `Note`
 
-#### Printing
+### Printing
 
 Send files to printers (physical or virtual) with personalized settings like color, tray selection, and copies.
 
 - **Valid Parameters**: `Active`, `Profile`, `Target`, `Preview`, `Source`, `Printing`, `Note`
 
-#### FTP Upload
+### FTP Upload
 
 Automate file uploads to FTP servers.
 
 - **Valid Parameters**: `Active`, `Profile`, `Target`, `Preview`, `Source`, `FTP`, `Note`
 
-#### Trigger Functions
+### Trigger Functions
 
 Execute workflows based on custom-defined events or scheduled times.
 
