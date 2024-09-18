@@ -1,5 +1,4 @@
 ### Create Modern Wiki
-### Create Professional Documentation like a Big Software Company
 
 # Get Started with AzMailer
 
@@ -274,4 +273,4 @@ Examples:
 
 ---
 
-This guide is intended to help you get started with AzMailer and configure various workflows and automation tasks. For further assistance, refer to the in-built help documentation or contact AzMailer support.
+This guide is intended to help you get started with AzMailer and configure various workflows and automation tasks.
