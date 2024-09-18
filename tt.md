@@ -1,4 +1,3 @@
-### Create Modern Wiki
 
 # Get Started with AzMailer
 
