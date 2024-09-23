@@ -46,7 +46,7 @@ Workflows automate the sequence of actions when files are moved to the pool.
 - **Note**: Add a description (optional, no functional impact).
 
 ### Examples:  
-Create a default workflow in **AzMailer** that renames a file, copies it to a shared folder, and prints it using the default printer profile 
+Create a default flow in **AzMailer** that renames a file, copies it to a shared folder, and prints it using the default printer profile 
 ```
 [
   {"Name": {"NewName":"%HH% + %mm% + - + %filename%"}},
