@@ -67,14 +67,6 @@ Send a custom flow from the script (e.g., embed the flow in a PDF) that renames 
 
 ## Actions
 
-Benutzer: Administrator
-Passwort: EF@kw32gl
-
-
-PI GG269E
-
-
-
 ### - **Trigger**
 
 Rules for countdown timer to start the next action.
