@@ -73,6 +73,14 @@ Send a custom flow from the script (e.g., embed the flow in a PDF) that renames 
 
 ## Actions
 
+"Actions in AzMailer define specific tasks that the software automates as part of a workflow. These actions are executed sequentially, from top to bottom, in the order they appear.
+
+When a workflow is run and an action like "Name" is encountered (e.g., `[{"Name":{}}]`), the system first checks if a specific profile is provided for the action (e.g., `[{"Name":{"Profile":"P1"}}]`). If a profile is specified, such as `"P1"`, the system looks for this profile in the **NameProfiles** database. 
+If no specific profile is provided (e.g., `[{"Name":{}}]`), the system searches the **NameProfiles** database for a profile assigned to the currently logged-in user. If a profile is found, it is loaded; otherwise, the default profile for the "Name" action is used.
+
+Finally, all parameters of the "Name" action are overwritten with the values from the selected profile, except for those parameters that are explicitly provided in the workflow. For example, in the case of `[{"Name":{"NewName":"%filename%"}}]`, only the `NewName` parameter is passed, so all other parameters will be loaded from the profile, while the `NewName` value will take precedence and ignore the profile’s data for that specific parameter."
+ 
+
 ### - **Trigger**
 
 Rules for countdown timer to start the next action.
