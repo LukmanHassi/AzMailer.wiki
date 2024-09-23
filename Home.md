@@ -46,7 +46,7 @@ Workflows automate the sequence of actions when files are moved to the pool.
 - **Note**: Add a description (optional, no functional impact).
 
 
-## How it works:
+### How it works:
 A loop goes through all existing workflows, e.g., the workflow Profile named "workflow01". When a file such as "attachment.pdf" is moved into the pool for "workflow01", the system first checks if the flow for "workflow01" is not empty. It then scans the contents of "attachment.pdf" to check if an embedded flow is found. If a flow is found in "attachment.pdf", it overrides the existing "workflow01" flow. Otherwise, the current "workflow01" flow remains unchanged.
 
 **AzMailer can scan the contents of .PDF and .TXT files**
