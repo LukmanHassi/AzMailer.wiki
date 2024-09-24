@@ -108,12 +108,6 @@ Rules for countdown timer to start the next action.
 - **Note**: Optional description with no functional impact.
 
 #### Example:
-To start the flow every minute:
-```
-[
-  {"Trigger": {"Timer":"yyyy-MM-dd HH:mm:50"}}
-]
-```
 starts at 8:00 p.m.:
 ```
 [
