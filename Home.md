@@ -194,7 +194,7 @@ Add PNG signature to a PDF:
 
 ```
 [
-  {"Merge": {"Stamp":"c:\\folder\\signature.png", "PositionXY":"50,50"}}
+  {"Merge": {"Stamp":"D:\\folder\\signature.png", "PositionXY":"50,50"}}
 ]
 ```
 
@@ -263,11 +263,11 @@ Automate file copying to local or network directories.
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
-Copy file to "C:\Archive":
+Copy file to "D:\\Archive":
 
 ```
 [
-  {"Copy": {"Source":"C:\file.pdf", "Destination":"C:\Archive", "Overwrite":"1"}}
+  {"Copy": {"Source":"D:\\file.pdf", "Destination":"D:\\Archive"}}
 ]
 ```
 
