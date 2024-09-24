@@ -194,7 +194,7 @@ Add PNG signature to a PDF:
 
 ```
 [
-  {"Merge": {"Stamp":"signature.png", "PositionXY":"50,50"}}
+  {"Merge": {"Stamp":"c:\\folder\\signature.png", "PositionXY":"50,50"}}
 ]
 ```
 
