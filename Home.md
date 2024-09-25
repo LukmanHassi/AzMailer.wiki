@@ -340,13 +340,24 @@ Send files via SMTP with HTML Body and customizable limits.
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
-Send email with an attachment:
+Send email: (If the email is sent via script, the script file will be sent as an attachment)
 ```
 [
-  {"Mail": {"FromMail":"sender@domain.com", "ToMail":"recipient@domain.com", "Subject":"Invoice", "Attachment":"invoice.pdf", "SMTPServer":"smtp.domain.com", "SMTPUser":"sender@domain.com"}}
+  {"Mail": {"ToMail":"recipient@domain.com", "Subject":"Invoice"}}
 ]
 ```
-
+Send email with no attachments:
+```
+[
+  {"Mail": {"ToMail":"recipient@domain.com", "Subject":"Invoice", "Attachment":" "}}
+]
+```
+Send email with additional attachments:
+```
+[
+  {"Mail": {"ToMail":"recipient@domain.com", "Subject":"Invoice", "Attachment":"this,C:\\files\\AGB.pdf"}}
+]
+```
 ---
 
 ### - **Print**
