@@ -270,6 +270,14 @@ Automate file copying to local or network directories.
 - **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
 - **Source**: Full path of the file to be copied.
 - **Pattern**: Define the folder naming pattern.
+  - `%yyyy%`: Year
+  - `%MM%`: Month
+  - `%dd%`: Day
+  - `%HH%`: Hour
+  - `%mm%`: Minute
+  - `%ss%`: Second
+  - `%fff%`: Millisecond
+  - `%\%`: Directory separator
 - **Overwrite**: Overwrite files in the target folder (0: No, 1: Yes).
 - **User**: Required if the file is protected.
 - **Pass**: Required if the file is protected.
@@ -281,7 +289,7 @@ Copy file to "D:\\Archive":
 
 ```
 [
-  {"Copy": {"Source":"D:\\file.pdf", "Destination":"D:\\Archive"}}
+  {"Copy": {"Destination":"D:\\Archive", "Pattern":"%yyyy% + %\\% + %MM% + %\\% + %dd% + %\\% + %HH% + %mm% + - + %ss% + %fff%"}}
 ]
 ```
 
@@ -289,7 +297,7 @@ Copy file to "D:\\Archive":
 
 ### - **Mail**
 
-Send files via SMTP with customizable limits.
+Send files via SMTP with HTML Body and customizable limits.
 
 #### Parameters:
 
@@ -304,10 +312,14 @@ Send files via SMTP with customizable limits.
 - **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
 - **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
 - **Source**: Full path of the file to be sent.
-- **SendLimitD**: Max emails per day.
-- **SendLimitH**: Max emails per hour.
-- **SendLimitM**: Max emails per minute.
+- **SendLimitD**: Max emails per day. If the limit is reached, sending will resume at 00:00:00
+- **SendLimitH**: Max emails per hour.  If the limit is reached, sending will resume at xx:00:00
+- **SendLimitM**: Max emails per minute. If the limit is reached, sending will resume at xx:xx:00
 - **SendMethod**: Choose how to send the email.
+  - `0`: mass - send to all recipients at the same time (mass = To.count + Cc.count + Bcc.count)
+  - `1`: single - individually send (single = 1x per email only To)
+  - `2`: single from csv - individually send (single = 1x per email only To) read the list of emails from CSV file
+- **List**: the CSV file if the SendMethod ist `2`selected
 - **FromMail**: Sender email.
 - **FromName**: Sender name.
 - **ToMail**: Recipient email.
@@ -329,7 +341,6 @@ Send files via SMTP with customizable limits.
 
 #### Example: 
 Send email with an attachment:
-
 ```
 [
   {"Mail": {"FromMail":"sender@domain.com", "ToMail":"recipient@domain.com", "Subject":"Invoice", "Attachment":"invoice.pdf", "SMTPServer":"smtp.domain.com", "SMTPUser":"sender@domain.com"}}
