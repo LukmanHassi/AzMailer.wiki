@@ -223,19 +223,33 @@ Create and validate XInvoices (XRechnung, ZUGFeRD, Factur-X) according to curren
   - 2: Create XML then process without validation (Always).
 - **Format**: Invoice format:
   - 0: Create CEFACT CII XML file.
-- 1: ZuGFeRD - Embedded XML in Source PDF: In this option, an CEFACT CII XML file is first created, then the source PDF will be converted to PDF/A-3, and the XML file will be embedded in the PDF. This functionality is only available for script-based generation. Note: PDF/A-3 is designed for long-term archiving, meaning the document cannot be modified after creation.
-- **Receipt**: Here, you can customize the contents of the X-Rechnung. All available specifications can be found in the parameters for each individual X-Rechnung/Receipt specification. The meaning of the parameters is available in the AzMailer software, where you can navigate to the XBuy Action window. Each field is identified by a specific ID labeled "BT."
+  - 1: ZuGFeRD - Create Embedded XML in Source PDF: In this option, an CEFACT CII XML file is first created, then the source PDF will be converted to PDF/A-3, and the XML file will be embedded in the PDF. This functionality is only available for script-based generation. Note: PDF/A-3 is designed for long-term archiving, meaning the document cannot be modified after creation.
+- **Receipt**: Customize the contents of the X-Rechnung. All available specifications can be found in the parameters for each individual X-Rechnung/Receipt specification. The meaning of the parameters is available in the AzMailer software, where you can navigate to the XBuy Action window. Each field is identified by a specific ID labeled "BT."
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
-Create an XInvoice:
+Script to create an invoice XRechnung:
 
 ```
 [
-  {"XBuy": {"Validif": "0", "Format": "1", "Receipt": {"BT1": "Company", "BT2": "12345"}}}
+   {"XBuy": {"Preview": "0","Validif": "0","Format": "0",
+         "Receipt": {"BT1": "00001","BT2": "20240925","BT3": "380","BT5": "EUR","BT9": "20240926","BT10": "04011000-1234512345",
+            "BG4": {"BT27": "TestSeller GmbH","BT30": "HRB 987654 B","BT31": "DE123456789","BT34": "contact@testseller.de",
+               "BG5": {"BT35": "Musterstraße 1","BT37": "Berlin","BT38": "10115","BT40": "DE"},
+               "BG6": {"BT41": "Max Mustermann","BT42": "+493012345679","BT43": "max.mustermann@testseller.de"}},
+            "BG7": {"BT44": "TestBuyer AG","BT49": "info@testbuyer.de",
+               "BG8": {"BT50": "Beispielweg 10","BT52": "Munich","BT53": "80331","BT55": "DE"}},
+            "BG13": {
+              "BG15": {"BT75": "Beispielweg 10","BT77": "Munich","BT78": "80331","BT80": "DE"}},
+            "BG16": {"BT81": "58",
+               "BG17": [{"BT84": "DE75512108001245126199","BT85": "TestBuyer AG","BT86": "BicXXX"}]},
+            "BG23": [{"BT118": "S","BT119": "19","BT120": ""}],
+            "BG25": [{"BT126": "1","BT129": "1","BT130": "XPP",
+            "BG29": {"BT148": "100,00"},
+                  "BG30": {"BT151": "S","BT152": "19"},
+                  "BG31": {"BT153": "Monitor","BT154": "Dell Monitor 27 Zoll"}}]}}}
 ]
 ```
-
 ---
 
 ### - **Copy**
