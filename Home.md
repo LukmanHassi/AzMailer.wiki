@@ -338,6 +338,7 @@ Send files via SMTP with HTML Body and customizable limits.
 - **IMAPUser**: IMAP user credentials.
 - **IMAPPassword**: IMAP password.
 - **Note**: Optional description with no functional impact.
+- **Variables**: Dynamic replacement of specific Email Body-Text and subject-Text. available for scripts only 
 
 #### Example: 
 Send email: (If the email is sent via script, the script file will be sent as an attachment)
