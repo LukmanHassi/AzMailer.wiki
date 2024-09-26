@@ -395,7 +395,7 @@ Print document:
 
 ```
 [
-  {"Print": {"Source": "document.pdf", "Printer": "AzMailer", "FromPage":"1","ToPage":"3", "Duplex": "0"}}
+  {"Print": {"Printer": "AzMailer", "FromPage":"1","ToPage":"3", "Duplex": "0"}}
 ]
 ```
 
