@@ -349,7 +349,7 @@ Send email: (If the email is sent via script, the script file will be sent as an
 Send email with no attachments:
 ```
 [
-  {"Mail": {"ToMail":"recipient@domain.com", "Subject":"Invoice", "Attachment":" "}}
+  {"Mail": {"ToMail":"recipient@domain.com", "Subject":"Invoice", "Attachment":"no"}}
 ]
 ```
 Send email with additional attachments:
