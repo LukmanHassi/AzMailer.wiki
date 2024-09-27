@@ -56,7 +56,7 @@ A loop goes through all active workflows, e.g., the workflow Profile named "work
 Create a default flow in **AzMailer** that renames a file, copies it to a shared folder, and prints it using the default printer profile 
 ```Flow
 [
-  {"Name": {"NewName":"%HH% + %mm% + - + %filename%"}},
+  {"Name": {"NewName":"%HH% %mm% - %filename%"}},
   {"Copy": {"Profile":"MyC1"}},
   {"Print": {}},
 ]
@@ -65,7 +65,7 @@ Create a default flow in **AzMailer** that renames a file, copies it to a shared
 Send a custom flow from the script (e.g., embed the flow in a PDF) that renames a file, copies it to a shared folder, and prints it using the default printer profile
 ```Flow
 **[
-  {"Name": {"NewName":"%HH% + %mm% + - + %filename%"}},
+  {"Name": {"NewName":"%HH% %mm% - %filename%"}},
   {"Copy": {"Profile":"MyC1"}},
   {"Print": {}},
 ]**
@@ -135,7 +135,7 @@ Automate Rename files based on predefined rules using either fixed names or vari
 - **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
 - **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
 - **Source**: Full path of the file to be processed.
-- **NewName**: Enter the new name. Use the `+` operator for string concatenation. Available variables:
+- **NewName**: Enter the new name. Available variables:
   - `%yyyy%`: Year
   - `%MM%`: Month
   - `%dd%`: Day
@@ -153,7 +153,7 @@ Rename file using time and filename:
 
 ```
 [
-  {"Name": {"NewName":"%HH% + %mm% + - + %filename%"}}
+  {"Name": {"NewName":"%HH%  %mm% - %filename%"}}
 ]
 ```
 
@@ -289,7 +289,7 @@ Copy file to "D:\\Archive":
 
 ```
 [
-  {"Copy": {"Destination":"D:\\Archive", "Pattern":"%yyyy% + %\\% + %MM% + %\\% + %dd% + %\\% + %HH% + %mm% + - + %ss% + %fff%"}}
+  {"Copy": {"Destination":"D:\\Archive", "Pattern":"%yyyy% \\ %MM% \\ %dd% \\ %HH%  %mm% - %ss% %fff%"}}
 ]
 ```
 
