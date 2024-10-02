@@ -399,5 +399,43 @@ Print document:
 ]
 ```
 
+### - **FTP**
+
+Automate the upload and download of files to an FTP server using FTP or FTPS protocols.
+
+#### Parameters:
+
+```
+{"FTP":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Stream":"","Server":"","User":"","Pass":"","Protocol":"","Port":"","ConnectionType":"","Verifycertificate":"","EncryptionMode":"","Destination":"","Overwrite":"","Note":""}}
+```
+
+#### Parameter Details:
+
+- **Active**: Action status (0 for inactive, 1 for active).
+- **Profile**: Assign unique name for the Action.
+- **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
+- **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
+- **Source**: Full path of the file to be printed.
+- **Stream**: A flow of data over a network connection upload or download.
+- **Server**: The computer or service that hosts files and manages requests from clients to upload or download those files.
+- **User**: The username required to authenticate with the server for access to files.
+- **Pass**: The password associated with the username to verify the identity of the user attempting to connect to the server.
+- **Protocol**: A set of rules governing the communication between the client and the server, in this case, FTP.
+- **Port**: The network port number used for the connection. The default port for FTP is 21.
+- **ConnectionType**: Refers to the method of connecting to the server, such as active or passive mode.
+- **VerifyCertificate**: A setting that determines whether the client should check the server’s SSL/TLS certificate to ensure it is valid and trusted.
+- **EncryptionMode**: The method used to encrypt the data being transferred, providing security during the file transfer process.
+- **Destination**: The target location on the server(Local or Remote) where files will be uploaded or from which files will be downloaded.
+- **Overwrite**: A setting that dictates whether to replace an existing file on the server if a file with the same name is exists.
+- **Note**: Optional description with no functional impact.
+
+#### Example: 
+upload file:
+
+```
+[
+  {"FTP": {"Profile":"U1", "Destination":"FTP/Archiv"}}
+]
+```
 ---
 
