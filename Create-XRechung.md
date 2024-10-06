@@ -66,6 +66,7 @@ AzMailer’s ability to handle commands in .txt or .pdf files is particularly us
 
 
 
+- **all valid parameters**: 
 
 ```  {
     "XBuy": {
