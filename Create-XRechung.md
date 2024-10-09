@@ -29,7 +29,7 @@ To automate XRechnung creation with AzMailer, follow these steps:
 ##### Scenario 1: Creating XRechnung from PDF
 
 ```
-[
+**[
    {"XBuy": {"Preview": "0","Validif": "0","Format": "0",
          "Receipt": {"BT1": "00001","BT2": "20240925","BT3": "380","BT5": "EUR","BT9": "20240926","BT10": "04011000-1234512345",
             "BG4": {"BT27": "TestSeller GmbH","BT30": "HRB 987654 B","BT31": "DE123456789","BT34": "contact@testseller.de",
@@ -46,7 +46,7 @@ To automate XRechnung creation with AzMailer, follow these steps:
             "BG29": {"BT148": "100,00"},
                   "BG30": {"BT151": "S","BT152": "19"},
                   "BG31": {"BT153": "Monitor","BT154": "Dell Monitor 27 Zoll"}}]}}}
-]
+]**
 ```
 
 ##### Scenario 2: Validating an Existing XRechnung XML
