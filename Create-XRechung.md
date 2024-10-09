@@ -1,37 +1,32 @@
-AzMailer is a versatile tool for automating document processes, including the creation of XRechnung (XInvoices). Here's a summary and step-by-step guide for working with AzMailer to generate XRechnung files:
+### AzMailer for Automated XRechnung Creation
 
-### Overview of AzMailer
-AzMailer automates document processing using workflows or command-line instructions, making it an efficient solution for businesses that need to streamline invoice creation. It supports various formats such as XRechnung, ZUGFeRD, and Factur-X, adhering to current standards for electronic invoicing.
+AzMailer is a versatile tool designed to automate document processes, including the creation of XInvoices (XRechnung, ZUGFeRD) using predefined workflows or custom command-line instructions. Here's a comprehensive guide on how to use AzMailer to create XRechnung documents:
 
-Key features include:
-- Automating workflows based on file placement in specified folders.
-- Processing commands embedded in text (.txt) or PDF files to create invoices, ideal for integration with ERP systems.
-- Using profiles to manage multiple users and specific tasks.
+#### Overview of AzMailer
 
-### Steps to Create an XRechnung with AzMailer
+AzMailer streamlines document automation through:
+- **Command-line control**: Execute tasks seamlessly without manual intervention.
+- **Flexible workflows**: Customize processes to fit specific needs, enhancing operational efficiency.
 
-1. **Define Workflow or Command**: You can trigger AzMailer to process a file automatically using predefined profiles, command-line instructions, or text commands within a file (e.g., a .txt or .pdf file). This process is useful for automating invoice creation without manual input.
+#### Creating an Automated XRechnung
 
-2. **Set up XBuy Action Parameters**: AzMailer’s XBuy action is specifically designed for XRechnung generation. The parameters for creating an XRechnung are detailed below.
+To automate XRechnung creation with AzMailer, follow these steps:
 
-   - **Active**: Set to 1 to activate the action.
-   - **Profile**: Assign a unique name to the task or use a default profile.
-   - **Target**: Specify the target user or profile.
-   - **Preview**: Set to 0 for background processing, or 1 if you require a preview window.
-   - **Source**: Provide the full file path to the document you want to process.
-   - **Validif**: Choose validation conditions (0 = only process if no errors or warnings, 1 = process if warnings exist, 2 = process without validation).
-   - **Format**: Choose the invoice format:
-     - `0`: Create a CEFACT CII XML file.
-     - `1`: Embed the XML in a PDF (PDF/A-3 format).
-   - **Receipt**: This parameter contains all the details of the XRechnung (e.g., buyer information, seller information, invoice items). Fields in the receipt correspond to the standard XRechnung fields, such as:
-     - **BT1**: Invoice number
-     - **BT2**: Invoice date
-     - **BT5**: Currency (e.g., EUR)
-     - **BG4**: Seller information
-     - **BG7**: Buyer information
-     - **BG25**: Line item details (e.g., product descriptions, quantities, and prices).
+1. **Setup and Configuration**:
+   - Ensure AzMailer is installed and configured on your system.
+   - Define parameters such as file paths, validation conditions, and invoice formats.
 
-3. **Create an XRechnung Script**: The invoice generation process can be automated by creating a script that defines all the required parameters. For example:
+2. **File Preparation**:
+   - Prepare source documents (e.g., PDFs, TXT files) containing invoice data.
+   - Optionally, create or validate existing XML files that will serve as XRechnung templates.
+
+3. **Executing the Process**:
+   - Use command-line instructions or predefined profiles to trigger the creation process automatically.
+   - AzMailer reads input files, extracts necessary data, and generates XRechnung documents in XML format.
+
+#### Example Scenarios
+
+##### Scenario 1: Creating XRechnung from PDF
 
 ```
 [
@@ -52,16 +47,19 @@ Key features include:
                   "BG30": {"BT151": "S","BT152": "19"},
                   "BG31": {"BT153": "Monitor","BT154": "Dell Monitor 27 Zoll"}}]}}}
 ]
-   ```
+```
 
-4. **Validate and Finalize**: Once the script is created, it can be executed through AzMailer. The tool will validate the invoice, generate the XML file, and either embed it into a PDF (PDF/A-3 format) or create a standalone XML file based on your chosen format.
+##### Scenario 2: Validating an Existing XRechnung XML
 
-### Tips for ERP Integration
-AzMailer’s ability to handle commands in .txt or .pdf files is particularly useful for integration with ERP systems. By automating invoice creation based on predefined commands, ERP systems can generate XRechnung files efficiently, reducing manual effort and minimizing errors.
+```
+[
+{"XBuy": {"Preview": "0","Validif": "0","Format": "0", "Source":"C:\\Users\\User\\Dokumente\\Xrechnung.xml"}},
+]
+```
 
+#### 
 
-
-
+AzMailer simplifies the process of XRechnung creation by automating the extraction, validation, and formatting of invoice data into compliant XML formats. By leveraging AzMailer's capabilities, businesses can achieve greater efficiency and accuracy in their document management workflows. For more information, refer to AzMailer's documentation or contact support for personalized assistance.
 
 
 
