@@ -57,7 +57,12 @@ To automate XRechnung creation with AzMailer, follow these steps:
 ]
 ```
 
-#### 
+### Note:
+
+Any collection of information must always be enclosed in square brackets `[]`. For example, each line item or product position (like `BG-25` in an invoice) must be placed inside its own set of square brackets. This ensures that the data is structured correctly when processed by AzMailer.
+Without this correct structure, the invoice might not be processed correctly, leading to errors or incomplete data in the XRechnung.
+
+--- 
 
 AzMailer simplifies the process of XRechnung creation by automating the extraction, validation, and formatting of invoice data into compliant XML formats. By leveraging AzMailer's capabilities, businesses can achieve greater efficiency and accuracy in their document management workflows. For more information, refer to AzMailer's documentation or contact support for personalized assistance.
 
