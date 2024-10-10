@@ -24,9 +24,9 @@ To automate XRechnung creation with AzMailer, follow these steps:
    - Use command-line instructions or predefined profiles to trigger the creation process automatically.
    - AzMailer reads input files, extracts necessary data, and generates XRechnung documents in XML format.
 
-#### Example Scenarios
+#### Examples
 
-##### Scenario 1: Creating XRechnung from PDF
+##### Creating XRechnung from PDF
 
 ```
 **[
@@ -49,12 +49,12 @@ To automate XRechnung creation with AzMailer, follow these steps:
 ]**
 ```
 
-##### Scenario 2: Validating an Existing XRechnung XML
+#####  Validating an Existing XRechnung XML
 
 ```
-[
+**[
 {"XBuy": {"Preview": "0","Validif": "0","Format": "0", "Source":"C:\\Users\\User\\Dokumente\\Xrechnung.xml"}},
-]
+]**
 ```
 
 ### Note:
