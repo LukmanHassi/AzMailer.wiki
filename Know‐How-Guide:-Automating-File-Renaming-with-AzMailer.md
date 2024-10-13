@@ -47,7 +47,7 @@ The following example demonstrates how to rename a file by combining the current
 
 ```json
 [
-  {"Name": {"NewName":"%HH% + %mm% + - + %filename%"}}
+  {"Name": {"NewName":"%HH%  %mm% - %filename%"}}
 ]
 ```
 
