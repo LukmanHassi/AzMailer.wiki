@@ -2,18 +2,12 @@
 
 AzMailer ist ein Tool, das entwickelt wurde, um Dokumentenprozesse zu automatisieren, einschließlich der Erstellung von XRechnungen (XRechnung, ZUGFeRD) mithilfe vordefinierter Workflows oder benutzerdefinierter Befehlszeilenanweisungen. Hier ist eine umfassende Anleitung, wie man AzMailer zur Erstellung von XRechnung-Dokumenten verwendet:
 
-#### Überblick über AzMailer
-
-AzMailer vereinfacht die Dokumentenautomatisierung durch:
-- **Befehlszeilensteuerung**: Führe Aufgaben nahtlos ohne manuelle Eingriffe aus.
-- **Flexible Workflows**: Passen Sie Prozesse an spezifische Bedürfnisse an, um die betriebliche Effizienz zu steigern.
 
 #### Automatisierte XRechnung-Erstellung
 
 Um die Erstellung von XRechnungen mit AzMailer zu automatisieren, befolgen Sie diese Schritte:
 
 1. **Einrichtung und Konfiguration**:
-   - Stellen Sie sicher, dass AzMailer auf Ihrem System installiert und konfiguriert ist.
    - Definieren Sie Parameter wie Dateipfade, Validierungsbedingungen und Rechnungsformate.
 
 2. **Dateivorbereitung**:
