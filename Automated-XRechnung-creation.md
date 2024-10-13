@@ -3,6 +3,12 @@
 AzMailer is a tool designed to automate document processes, including the creation of XInvoices (XRechnung, ZUGFeRD) using predefined workflows or custom command-line instructions. Here's a comprehensive guide on how to use AzMailer to create XRechnung documents:
 
 #### Creating an Automated XRechnung
+Key Features and Usages:
+Create XRechnung via AzMailer GUI
+Generate XRechnung from PDF or TXT Files
+Generate and Embed XRechnung into PDF (ZUGFeRD Format)
+Validate Existing XRechnung XML Files
+Load and Read XRechnung XML Files
 
 To automate XRechnung creation with AzMailer, follow these steps:
 
