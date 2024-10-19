@@ -427,8 +427,7 @@ Automate the upload and download of files to an FTP server using FTP or FTPS pro
 - **EncryptionMode**: The method used to encrypt the data being transferred, providing security during the file transfer process.
 - **Overwrite**: A setting that dictates whether to replace an existing file on the server if a file with the same name is exists.
 - **Destination**: The target location on the server(Local or Remote) where files will be uploaded or from which files will be downloaded.
-- **DeleteSource**: Delete the source file after it has been copied (use this option only if the copy is the final action).
-
+- **DeleteSource**: Delete the source file after it has been uploaded or downloaded (use this option only if the FTP is the final action).
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
