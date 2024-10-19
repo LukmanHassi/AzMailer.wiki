@@ -258,7 +258,7 @@ Automate file copying to local or network directories.
 #### Parameters:
 
 ```
-{"Copy":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Pattern":"","Overwrite":"","User":"","Pass":"","Destination":"","Note":""}}
+{"Copy":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Pattern":"","User":"","Pass":"","Overwrite":"","Destination":"","DeleteSource":"","Note":""}}
 ```
 
 #### Parameter Details:
@@ -277,10 +277,11 @@ Automate file copying to local or network directories.
   - `%ss%`: Second
   - `%fff%`: Millisecond
   - `%\%`: Directory separator
-- **Overwrite**: Overwrite files in the target folder (0: No, 1: Yes).
 - **User**: Required if the file is protected.
 - **Pass**: Required if the file is protected.
+- **Overwrite**: Overwrite files in the target folder (0: No, 1: Yes).
 - **Destination**: Target folder path.
+- **DeleteSource**: Delete the source file after it has been copied (use this option only if the copy is the final action).
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
@@ -405,7 +406,7 @@ Automate the upload and download of files to an FTP server using FTP or FTPS pro
 #### Parameters:
 
 ```
-{"FTP":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Stream":"","Server":"","User":"","Pass":"","Protocol":"","Port":"","ConnectionType":"","Verifycertificate":"","EncryptionMode":"","Destination":"","Overwrite":"","Note":""}}
+{"FTP":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Stream":"","Server":"","User":"","Pass":"","Protocol":"","Port":"","ConnectionType":"","Verifycertificate":"","EncryptionMode":"","Overwrite":"","Destination":"","DeleteSource":"","Note":""}}
 ```
 
 #### Parameter Details:
@@ -424,8 +425,10 @@ Automate the upload and download of files to an FTP server using FTP or FTPS pro
 - **ConnectionType**: Refers to the method of connecting to the server, such as active or passive mode.
 - **VerifyCertificate**: A setting that determines whether the client should check the server’s SSL/TLS certificate to ensure it is valid and trusted.
 - **EncryptionMode**: The method used to encrypt the data being transferred, providing security during the file transfer process.
-- **Destination**: The target location on the server(Local or Remote) where files will be uploaded or from which files will be downloaded.
 - **Overwrite**: A setting that dictates whether to replace an existing file on the server if a file with the same name is exists.
+- **Destination**: The target location on the server(Local or Remote) where files will be uploaded or from which files will be downloaded.
+- **DeleteSource**: Delete the source file after it has been copied (use this option only if the copy is the final action).
+
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
