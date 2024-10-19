@@ -50,7 +50,7 @@ All actions can be fully automated without user interaction, making them ideal f
 - Upload files to FTP server  
 - Download files from FTP server  
 
-
+---
 
 ## Requirements
 
