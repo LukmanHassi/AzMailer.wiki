@@ -48,7 +48,7 @@ All actions can be fully automated without user interaction, making them ideal f
 
 **Virtual Printing**  
 - Create a virtual printer  
-- Convert all inputs to PDF and save to a specified folder  
+- Convert all virtual printer inputs to PDF and save to a specified folder  
 
 ---
 
