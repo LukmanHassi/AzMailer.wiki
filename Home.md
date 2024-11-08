@@ -199,14 +199,14 @@ Add PNG signature to a PDF:
 
 ---
 
-### - **XBuy**
+### - **XInvoice**
 
 Create and validate XInvoices (XRechnung, ZUGFeRD, Factur-X) according to current standards.
 
 #### Parameters:
  
 ```
-{"XBuy":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Validif":"","Format":"","Receipt":{"BT1":"","BT2":"","BT3":"","BT5":"","BT6":"","BT7":"","BT8":"","BT9":"","BT10":"","BT11":"","BT12":"","BT13":"","BT14":"","BT15":"","BT16":"","BT17":"","BT18":"","BT19":"","BT20":"","BG1":[{"BT21":"","BT22":""},{"BT21":"","BT22":""}],"BG2":{"BT23":"","BT24":""},"BG3":[{"BT25":"","BT26":""}],"BG4":{"BT27":"","BT28":"","BT29":[],"BT30":"","BT31":"","BT32":"","BT33":"","BT34":"","BG5":{"BT35":"","BT36":"","BT162":"","BT37":"","BT38":"","BT39":"","BT40":""},"BG6":{"BT41":"","BT42":"","BT43":""}},"BG7":{"BT44":"","BT45":"","BT46":"","BT47":"","BT48":"","BT49":"","BG8":{"BT50":"","BT51":"","BT163":"","BT52":"","BT53":"","BT54":"","BT55":""},"BG9":{"BT56":"","BT57":"","BT58":""}},"BG10":{"BT59":"","BT60":"","BT61":""},"BG11":{"BT62":"","BT63":"","BG12":{"BT64":"","BT65":"","BT164":"","BT66":"","BT67":"","BT68":"","BT69":""}},"BG13":{"BT70":"","BT71":"","BT72":"","BG14":{"BT73":"","BT74":""},"BG15":{"BT75":"","BT76":"","BT165":"","BT77":"","BT78":"","BT79":"","BT80":""}},"BG16":{"BT81":"","BT82":"","BT83":"","BG17":[{"BT84":"","BT85":"","BT86":""}],"BG18":{"BT87":"","BT88":""},"BG19":{"BT89":"","BT90":"","BT91":""}},"BG20":[{"BT92":"","BT93":"","BT94":"","BT95":"","BT96":"","BT97":"","BT98":""}],"BG21":[{"BT99":"","BT100":"","BT101":"","BT102":"","BT103":"","BT104":"","BT105":""}],"BG22":{"BT106":"","BT107":"","BT108":"","BT109":"","BT110":"","BT111":"","BT112":"","BT113":"","BT114":"","BT115":""},"BG23":[{"BT116":"","BT117":"","BT118":"","BT119":"","BT120":"","BT121":""}],"BG24":[{"BT122":"","BT123":"","BT124":"","BT125":""}],"BG25":[{"BT126":"","BT127":"","BT128":"","BT129":"","BT130":"","BT131":"","BT132":"","BT133":"","BG26":{"BT134":"","BT135":""},"BG27":[{"BT136":"","BT137":"","BT138":"","BT139":"","BT140":""}],"BG28":[{"BT141":"","BT142":"","BT143":"","BT144":"","BT145":""}],"BG29":{"BT146":"","BT147":"","BT148":"","BT149":"","BT150":""},"BG30":{"BT151":"","BT152":""},"BG31":{"BT153":"","BT154":"","BT155":"","BT156":"","BT157":"","BT158":[],"BT159":"","BG32":[{"BT160":"","BT161":""},{"BT160":"","BT161":""}]}}]},"Note":"","LastModifiedUser":"","LastModifiedTime":"","CreationUser":"","CreationTime":""}}
+{"XInvoice":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Validif":"","Format":"","Invoice":{"BT1":"","BT2":"","BT3":"","BT5":"","BT6":"","BT7":"","BT8":"","BT9":"","BT10":"","BT11":"","BT12":"","BT13":"","BT14":"","BT15":"","BT16":"","BT17":"","BT18":"","BT19":"","BT20":"","BG1":[{"BT21":"","BT22":""},{"BT21":"","BT22":""}],"BG2":{"BT23":"","BT24":""},"BG3":[{"BT25":"","BT26":""}],"BG4":{"BT27":"","BT28":"","BT29":[],"BT30":"","BT31":"","BT32":"","BT33":"","BT34":"","BG5":{"BT35":"","BT36":"","BT162":"","BT37":"","BT38":"","BT39":"","BT40":""},"BG6":{"BT41":"","BT42":"","BT43":""}},"BG7":{"BT44":"","BT45":"","BT46":"","BT47":"","BT48":"","BT49":"","BG8":{"BT50":"","BT51":"","BT163":"","BT52":"","BT53":"","BT54":"","BT55":""},"BG9":{"BT56":"","BT57":"","BT58":""}},"BG10":{"BT59":"","BT60":"","BT61":""},"BG11":{"BT62":"","BT63":"","BG12":{"BT64":"","BT65":"","BT164":"","BT66":"","BT67":"","BT68":"","BT69":""}},"BG13":{"BT70":"","BT71":"","BT72":"","BG14":{"BT73":"","BT74":""},"BG15":{"BT75":"","BT76":"","BT165":"","BT77":"","BT78":"","BT79":"","BT80":""}},"BG16":{"BT81":"","BT82":"","BT83":"","BG17":[{"BT84":"","BT85":"","BT86":""}],"BG18":{"BT87":"","BT88":""},"BG19":{"BT89":"","BT90":"","BT91":""}},"BG20":[{"BT92":"","BT93":"","BT94":"","BT95":"","BT96":"","BT97":"","BT98":""}],"BG21":[{"BT99":"","BT100":"","BT101":"","BT102":"","BT103":"","BT104":"","BT105":""}],"BG22":{"BT106":"","BT107":"","BT108":"","BT109":"","BT110":"","BT111":"","BT112":"","BT113":"","BT114":"","BT115":""},"BG23":[{"BT116":"","BT117":"","BT118":"","BT119":"","BT120":"","BT121":""}],"BG24":[{"BT122":"","BT123":"","BT124":"","BT125":""}],"BG25":[{"BT126":"","BT127":"","BT128":"","BT129":"","BT130":"","BT131":"","BT132":"","BT133":"","BG26":{"BT134":"","BT135":""},"BG27":[{"BT136":"","BT137":"","BT138":"","BT139":"","BT140":""}],"BG28":[{"BT141":"","BT142":"","BT143":"","BT144":"","BT145":""}],"BG29":{"BT146":"","BT147":"","BT148":"","BT149":"","BT150":""},"BG30":{"BT151":"","BT152":""},"BG31":{"BT153":"","BT154":"","BT155":"","BT156":"","BT157":"","BT158":[],"BT159":"","BG32":[{"BT160":"","BT161":""},{"BT160":"","BT161":""}]}}]},"Note":"","LastModifiedUser":"","LastModifiedTime":"","CreationUser":"","CreationTime":""}}
 ```
 
 #### Parameter Details:
@@ -223,7 +223,7 @@ Create and validate XInvoices (XRechnung, ZUGFeRD, Factur-X) according to curren
 - **Format**: Invoice format:
   - 0: Create CEFACT CII XML file.
   - 1: ZuGFeRD - Create Embedded XML in Source PDF: In this option, an CEFACT CII XML file is first created, then the source PDF will be converted to PDF/A-3, and the XML file will be embedded in the PDF. This functionality is only available for script-based generation. Note: PDF/A-3 is designed for long-term archiving, meaning the document cannot be modified after creation.
-- **Receipt**: Customize the contents of the X-Rechnung. All available specifications can be found in the parameters for each individual X-Rechnung/Receipt specification. The meaning of the parameters is available in the AzMailer software, where you can navigate to the XBuy Action window. Each field is identified by a specific ID labeled "BT."
+- **Invoice**: Customize the contents of the X-Rechnung. All available specifications can be found in the parameters for each individual X-Rechnung/Receipt specification. The meaning of the parameters is available in the AzMailer software, where you can navigate to the XBuy Action window. Each field is identified by a specific ID labeled "BT."
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
@@ -231,8 +231,8 @@ Script to create an invoice XRechnung:
 
 ```
 [
-   {"XBuy": {"Preview": "0","Validif": "0","Format": "0",
-         "Receipt": {"BT1": "00001","BT2": "20240925","BT3": "380","BT5": "EUR","BT9": "20240926","BT10": "04011000-1234512345",
+   {"XInvoice": {"Preview": "0","Validif": "0","Format": "0",
+         "Invoice": {"BT1": "00001","BT2": "20240925","BT3": "380","BT5": "EUR","BT9": "20240926","BT10": "04011000-1234512345",
             "BG4": {"BT27": "TestSeller GmbH","BT30": "HRB 987654 B","BT31": "DE123456789","BT34": "contact@testseller.de",
                "BG5": {"BT35": "Musterstraße 1","BT37": "Berlin","BT38": "10115","BT40": "DE"},
                "BG6": {"BT41": "Max Mustermann","BT42": "+493012345679","BT43": "max.mustermann@testseller.de"}},
