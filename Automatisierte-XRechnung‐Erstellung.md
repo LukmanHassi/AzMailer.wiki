@@ -31,8 +31,8 @@ Um die Erstellung von XRechnungen mit AzMailer zu automatisieren, befolgen Sie d
 
 ```
 **[
-   {"XBuy": {"Preview": "0","Validif": "0","Format": "0",
-         "Receipt": {"BT1": "00001","BT2": "20240925","BT3": "380","BT5": "EUR","BT9": "20240926","BT10": "04011000-1234512345",
+   {"XInvoice": {"Preview": "0","Validif": "0","Format": "0",
+         "Invoice": {"BT1": "00001","BT2": "20240925","BT3": "380","BT5": "EUR","BT9": "20240926","BT10": "04011000-1234512345",
             "BG4": {"BT27": "TestSeller GmbH","BT30": "HRB 987654 B","BT31": "DE123456789","BT34": "contact@testseller.de",
                "BG5": {"BT35": "Musterstraße 1","BT37": "Berlin","BT38": "10115","BT40": "DE"},
                "BG6": {"BT41": "Max Mustermann","BT42": "+493012345679","BT43": "max.mustermann@testseller.de"}},
@@ -68,7 +68,7 @@ AzMailer vereinfacht den Prozess der XRechnung-Erstellung durch die Automatisier
 
 ---
 ### alle gültigen Parameter:
-    "XBuy": {
+    "XInvoice": {
       "ID": "",
       "Active": "",
       "Profile": "",
@@ -77,7 +77,7 @@ AzMailer vereinfacht den Prozess der XRechnung-Erstellung durch die Automatisier
       "Source": "",
       "Validif": "",
       "Format": "",
-      "Receipt": {
+      "Invoice": {
         "BT1": "",
         "BT2": "",
         "BT3": "",
