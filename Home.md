@@ -440,6 +440,51 @@ upload file:
 [
   {"FTP": {"Profile":"U1", "Destination":"FTP/Archiv"}}
 ]
+
+### - **Run**
+
+Automate the run a specified .exe file as a different user, passing custom command / Script (like powershell.exe or cmd.exe) 
+
+#### Parameters:
+
+```
+{"Run":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Program":"","Command":"","User":"","Pass":"","Domain":"","Note":""}}
+```
+
+#### Parameter Details:
+
+- **Active**: Action status (0 for inactive, 1 for active).
+- **Profile**: Assign unique name for the Action.
+- **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
+- **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
+- **Source**: Full path of the file to be printed.
+- **Program**: The path to the executable e.g. PowerShell.exe or CMD.exe:  
+- **Command**: Parameters, Script or Command to pass to the executable.  
+- **User**: runas User
+- **Pass**: user Password 
+- **Domain**:  The domain of the user if not needed.
+- **Note**: Optional description with no functional impact.
+
+#### Example: 
+Run PowerShell script:
+
+```
+[
+ {"Run": { "Preview": "0", "Program":"powershell.exe", "Command": "Write-Output \"The result of 1 + 1 is: \" (1 + 1)" }},
+]
 ```
 ---
+
+
+
+
+
+
+
+
+
+
+
+
+
 
