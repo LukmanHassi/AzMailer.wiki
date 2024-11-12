@@ -416,15 +416,18 @@ Automate the upload and download of files to an FTP server using FTP or FTPS pro
 - **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
 - **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
 - **Source**: Full path of the file to be printed.
+
+- **Protocol**: A set of rules governing the communication between the client and the server, in this case, FTP or SFTP.
+
 - **Stream**: A flow of data over a network connection upload or download.
 - **Server**: The computer or service that hosts files and manages requests from clients to upload or download those files.
 - **User**: The username required to authenticate with the server for access to files.
 - **Pass**: The password associated with the username to verify the identity of the user attempting to connect to the server.
-- **Protocol**: A set of rules governing the communication between the client and the server, in this case, FTP.
 - **Port**: The network port number used for the connection. The default port for FTP is 21.
 - **ConnectionType**: Refers to the method of connecting to the server, such as active or passive mode.
-- **VerifyCertificate**: A setting that determines whether the client should check the server’s SSL/TLS certificate to ensure it is valid and trusted.
+- **VerifyCertificate**: A setting that determines whether the client should check the server’s SSL/TLS certificate or FingerPrint to ensure it is valid and trusted.
 - **EncryptionMode**: The method used to encrypt the data being transferred, providing security during the file transfer process.
+- **FingerPrint**:  is a unique hash of the server’s public key used by clients to verify the server's identity and ensure secure connections (for SFTP only).
 - **Overwrite**: A setting that dictates whether to replace an existing file on the server if a file with the same name is exists.
 - **Destination**: The target location on the server(Local or Remote) where files will be uploaded or from which files will be downloaded.
 - **DeleteSource**: Delete the source file after it has been uploaded or downloaded (use this option only if the FTP is the final action).
