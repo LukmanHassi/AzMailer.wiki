@@ -20,6 +20,7 @@ AzMailer is a powerful and versatile tool designed to streamline business proces
 
 4. **XInvoice Support**:  
    - Create and validate XInvoices according to global standards.  
+   - XRechnung Validator
 
 5. **Printing and PDF Printing Automation**:  
    - Send documents to physical or virtual printers with customizable settings.  
