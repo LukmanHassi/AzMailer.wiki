@@ -258,7 +258,7 @@ Automate file copying to local or network directories.
 #### Parameters:
 
 ```
-{"Copy":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Pattern":"","User":"","Pass":"","Overwrite":"","Destination":"","DeleteSource":"","Note":""}}
+{"SMB":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Pattern":"","User":"","Pass":"","Overwrite":"","Destination":"","Task":"","Note":""}}
 ```
 
 #### Parameter Details:
@@ -281,7 +281,9 @@ Automate file copying to local or network directories.
 - **Pass**: Required if the file is protected.
 - **Overwrite**: Overwrite files in the target folder (0: No, 1: Yes).
 - **Destination**: Target folder path.
-- **DeleteSource**: Delete the source file after it has been copied (use this option only if the copy is the final action).
+- **Task**: Copy or move files within the Windows environment or across a network.
+  - `0`: Copy
+  - `1`: Move
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
@@ -289,7 +291,7 @@ Copy file to "D:\\Archive":
 
 ```
 [
-  {"Copy": {"Destination":"D:\\Archive", "Pattern":"%yyyy% \\ %MM% \\ %dd% \\ %HH%  %mm% - %ss% %fff%"}}
+  {"Task": {"Destination":"D:\\Archive", "Pattern":"%yyyy% \\ %MM% \\ %dd% \\ %HH%  %mm% - %ss% %fff%"}}
 ]
 ```
 
