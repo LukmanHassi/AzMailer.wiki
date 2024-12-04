@@ -44,7 +44,7 @@ Workflows automate the sequence of actions when files are moved to the pool.
 - **Pool**: is the location where AzMailer looks for files to process.
 - **Trigger**: [Interval, Repeat, At] 
   - `Interval`: Frequency of workflow execution.
-  - `Repeat`: Number of executions within the interval (0 for infinite).
+  - `Repeat`: Number of executions before the workflow is deactivated (0 for infinite).
   - `At`: Start time of the interval (yyyy-MM-dd HH:mm:ss), e.g., yyyy-MM-dd 10:00:00
 - **Note**: Add a description (optional, no functional impact).
 
