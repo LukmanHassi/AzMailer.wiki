@@ -446,7 +446,7 @@ upload file:
 ]
 ```
 
-### - **FTP**
+### - **Cloud**
 
 Automate the upload and download of files to an Cloud storage server 
 
