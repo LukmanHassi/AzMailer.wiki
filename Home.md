@@ -422,9 +422,7 @@ Automate the upload and download of files to an FTP server using FTP or FTPS pro
 - **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
 - **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
 - **Source**: Full path of the file to be printed.
-
 - **Protocol**: A set of rules governing the communication between the client and the server, in this case, FTP or SFTP.
-
 - **Stream**: A flow of data over a network connection upload or download.
 - **Server**: The computer or service that hosts files and manages requests from clients to upload or download those files.
 - **User**: The username required to authenticate with the server for access to files.
@@ -444,7 +442,41 @@ upload file:
 
 ```
 [
-  {"FTP": {"Profile":"U1", "Destination":"FTP/Archiv"}}
+  {"FTP": {"Stream":"1", "Task":"0", "Profile":"U1", "Destination":"FTP/Archiv"}}
+]
+```
+
+### - **FTP**
+
+Automate the upload and download of files to an Cloud storage server 
+
+#### Parameters:
+
+```
+{"Cloud":{"Active":"","Profile":"","Target":"","Preview":"","Provider":"","Source":"","Stream":"","Pattern":"","Overwrite":"","Destination":"","Task":"","Note":""}}
+```
+
+#### Parameter Details:
+
+- **Active**: Action status (0 for inactive, 1 for active).
+- **Profile**: Assign unique name for the Action.
+- **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
+- **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
+- **Source**: Full path of the file to be printed.
+- **Provider**: Cloud Provider 0 OneDrive
+- **Stream**: A flow of data over a network connection upload or download.
+- **Pattern**: 
+- **Overwrite**: A setting that dictates whether to replace an existing file on the server if a file with the same name is exists.
+- **Destination**: The target location on the server(Local or Remote) where files will be uploaded or from which files will be downloaded.
+- **Task**: Copy or move
+- **Note**: Optional description with no functional impact.
+
+#### Example: 
+upload file:
+
+```
+[
+  {"Cloud": {"Stream":"1", "Task":"0", "Source":"c:\\SourceFolder", "Destination":"MyDrive/Archiv", }}
 ]
 ```
 
