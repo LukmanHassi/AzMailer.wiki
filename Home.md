@@ -463,7 +463,7 @@ Automate the run a specified .exe file as a different user, passing custom comma
 - **Source**: Full path of the file to be printed.
 - **Program**: The path to the executable e.g. PowerShell.exe or CMD.exe:  
 - **Command**: Parameters, Script or Command to pass to the executable.  
-- **User**: runas User
+- **User**: runas User. If you want to Run a *.exe automated as an administrator, the user must have the necessary permissions to bypass User Account Control (UAC). For example, on a Windows client, you need to activate the defualt **Administrator account**, as it has the required permissions.
 - **Pass**: user Password 
 - **Domain**:  The domain of the user if not needed.
 - **Note**: Optional description with no functional impact.
