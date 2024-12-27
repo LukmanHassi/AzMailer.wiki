@@ -262,7 +262,7 @@ Automate file copying to local or network directories.
 #### Parameters:
 
 ```
-{"SMB":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","Pattern":"","User":"","Pass":"","Overwrite":"","Destination":"","Task":"","Note":""}}
+{"SMB":{"Active":"","Profile":"","Target":"","Preview":"","Source":"","User":"","Pass":"","Overwrite":"","Destination":"","Task":"","Note":""}}
 ```
 
 #### Parameter Details:
@@ -272,7 +272,10 @@ Automate file copying to local or network directories.
 - **Target**: Assign profiles to specific users when multiple people share the database, or set the profile to 'default'. Only one profile can be set as the default.
 - **Preview**: Set '0' to process data in the background with no window displayed. Set '1' if user interaction is required, a window will open.
 - **Source**: Full path of the file to be copied.
-- **Pattern**: Define the folder naming pattern.
+- **User**: Required if the file is protected.
+- **Pass**: Required if the file is protected.
+- **Overwrite**: Overwrite files in the target folder (0: No, 1: Yes).
+- **Destination**:  Target folder path.
   - `%yyyy%`: Year
   - `%MM%`: Month
   - `%dd%`: Day
@@ -280,22 +283,20 @@ Automate file copying to local or network directories.
   - `%mm%`: Minute
   - `%ss%`: Second
   - `%fff%`: Millisecond
+  - `%EnvironmentVariables%`: Windows Environment Variables e.g. %USERPROFILE%
+  - `%base%`: AzMailer base Folder path
   - `%\%`: Directory separator
-- **User**: Required if the file is protected.
-- **Pass**: Required if the file is protected.
-- **Overwrite**: Overwrite files in the target folder (0: No, 1: Yes).
-- **Destination**: Target folder path.
 - **Task**: Copy or move files within the Windows environment or across a network.
   - `0`: Copy
   - `1`: Move
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
-Copy file to "D:\\Archive":
+Copy file to "C:\Users\<CurrentUsername>\Documents\Archive\<Year>\<<Month>":
 
 ```
 [
-  {"Task": {"Destination":"D:\\Archive", "Pattern":"%yyyy% \\ %MM% \\ %dd% \\ %HH%  %mm% - %ss% %fff%"}}
+  {"SMB": {"Task":"0", "Preview":"0", "Destination":"%USERPROFILE% \\ Documents \\ Archive \\ %yyyy% \\ %MM%"}}
 ]
 ```
 
