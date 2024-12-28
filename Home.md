@@ -292,7 +292,7 @@ Automate file copying to local or network directories.
 - **Note**: Optional description with no functional impact.
 
 #### Example: 
-Copy file to "C:\Users\<CurrentUsername>\Documents\Archive\<Year>\<<Month>":
+Copy file to "C:\Users\<CurrentUsername>\Documents\Archive\<Year>\<Month>":
 
 ```
 [
