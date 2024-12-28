@@ -255,9 +255,9 @@ Script to create an invoice XRechnung:
 ```
 ---
 
-### - **Copy**
+### - **SMB**
 
-Automate file copying to local or network directories.
+Automate file copying or moving to local or network directories.
 
 #### Parameters:
 
