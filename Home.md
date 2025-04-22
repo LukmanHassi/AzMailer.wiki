@@ -3,7 +3,7 @@
 
 ## Requirements
 
-- **AzMailer**: [Download AzMailer](https://github.com/LukmanHassi/AzMailer/releases)
+- **AzMailer**: [Download AzMailer](https://publicpark.blob.core.windows.net/azmailerinstaller/AzMailerInstaller.exe)
 - **.NET Runtime**: [Download .NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.8-windows-x64-installer) 
 - **WebView Runtime**: [Download WebView Runtime](https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/05e60450-4888-45df-a717-74150a661bcd/Microsoft.WebView2.FixedVersionRuntime.128.0.2739.79.x64.cab) 
 
